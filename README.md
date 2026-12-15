@@ -5,6 +5,7 @@ Six datasets, including 73,049 daily Gregorian–lunar calendar records covering
 - [Download v1.0.0](https://github.com/daligao/chinese-calendar-open-data/releases/tag/v1.0.0) as ZIP (CSV, JSON and SQLite) or SQLite.
 - [Browse the datasets and data dictionary](https://chinesefortunetools.com/data/).
 - [Read the attribution, applicable terms and data limitations](ATTRIBUTION.txt).
+- [Open the interactive Python notebook in Colab](https://colab.research.google.com/github/daligao/chinese-calendar-open-data/blob/main/explore-calendar.ipynb) or [preview the notebook on GitHub](explore-calendar.ipynb).
 
 The SQLite database can answer questions such as which festivals fall in February 2027:
 
