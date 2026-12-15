@@ -1,0 +1,29 @@
+Data Sources and Attribution
+
+Source data: Hong Kong Observatory (HKO), Government of the Hong Kong Special Administrative Region, via DATA.GOV.HK.
+
+Intellectual property rights in the original source data belong to the Government of the Hong Kong Special Administrative Region and the relevant rights holders, including the Hong Kong Observatory where applicable.
+
+The source data are reused under the Terms and Conditions of DATA.GOV.HK.
+
+ChineseFortuneTools.com independently processes and structures the source data into downloadable datasets. Derived fields, transformations and calculations are not official HKO publications.
+
+This website is not affiliated with or endorsed by the Hong Kong Observatory or the Hong Kong SAR Government.
+
+Sources:
+
+https://www.hko.gov.hk/en/gts/time/conversion.htm
+
+https://data.gov.hk/en/terms-and-conditions
+
+Coverage and version
+
+Version 1.0.0. Source snapshot updated December 6, 2026. Attribution added December 15, 2026. Calendar coverage is January 1, 1901 through December 31, 2100. The sexagenary dataset covers one complete 60-entry cycle.
+
+HKO provides the Gregorian and lunar calendar labels and published civil dates for solar terms. ChineseFortuneTools.com derives numeric lunar month and leap indicators, festival classifications, zodiac ranges and editorial mappings. The lunar month already in progress on January 1, 1901 has an unknown leap flag. Zodiac range end dates for 2100 require 2101 data.
+
+Solar terms have civil-day precision. Events close to midnight can shift a published civil date by one day. Li Chun dates are date-level references. Consult an exact transition time and applicable time zone for births near Li Chun. Festival practices vary by region.
+
+Data are provided as is, without warranties of accuracy, completeness or fitness for any particular purpose. The applicable terms are linked above.
+
+Keep this README with standalone CSV, JSON and SQLite files. The complete ZIP includes this notice as ATTRIBUTION.txt.
